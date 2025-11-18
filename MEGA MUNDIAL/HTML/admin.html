@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <title>Mega Mundial | Panel Admin</title>
+    <meta name="author" content="Maria" />
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    
+    <link rel="stylesheet" href="../CSS/principal.css" />
+    <link rel ="stylesheet" href = "../CSS/perfil.css" />
+    <link rel="stylesheet" href="../CSS/admin.css" /> 
+    <link rel="stylesheet" href="../CSS/modooscuro.css"/>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <logo class="logo">
+        <button class="text-logo"><a href="MegaMundial.html">MEGA MUNDIAL</a></button>
+      </logo>
+      <navbar class="navbar">
+        <form class="search-bar" action="/search" method="get">
+          <input
+            type="text"
+            placeholder="Escribe tu búsqueda..."
+            name="q"
+            class="search-input"
+          />
+          <button type="submit" class="search-button">Buscar</button>
+        </form>
+      </navbar>
+      <hbuttons>
+        <div class="theme-switch-wrapper">
+           
+        </div>
+        <button class="general">Iniciar sesión</button>
+        <button class="general">Registrarse</button>
+        <button id="perfil"></button>
+      </hbuttons>
+    </header>
+    
+    <main class="admin-container">
+        
+        <div class="admin-header">
+            <div class="profile-avatar"><a href="admin.html">👤</a></div> 
+            <h1>Administrador</h1>
+        </div>
+
+        <button class="create-category-btn"><a href="creacion.html">Crear categoría/mundial</a></button>
+
+        <h2 class="section-title">Publicaciones</h2>
+        
+        <div class="posts-moderation-list">
+            
+            <div class="post-card moderation-card" data-post-id="1">
+                <div class="post-header">
+                    <div class="post-user-avatar">👤</div>
+                    <span class="post-username">PABLO</span>
+                </div>
+                <div class="post-content">
+                    <img src="../Imagenes/Otros/celebracion.jpeg" alt="Fans de fútbol celebrando" class="post-image">
+                    <p>El Mundial no solo es una competencia, es una celebración global donde surgen historias de esfuerzo, lágrimas, alegría y unión. ¿Recuerdan ese partido que los hizo gritar o llorar? ¿Ese momento en que un gol cambió todo?</p>
+                </div>
+                
+                <div class="moderation-actions">
+                    <button class="action-btn accept-btn">ACEPTAR</button>
+                    <button class="action-btn delete-btn">ELIMINAR</button>
+                </div>
+            </div>
+
+            <div class="post-card moderation-card" data-post-id="2">
+                <div class="post-header">
+                    <div class="post-user-avatar">👤</div>
+                    <span class="post-username">JUAN</span>
+                </div>
+                <div class="post-content">
+                    <img src="../Imagenes/Otros/Messi.jpg" alt="Messi con el trofeo" class="post-image">
+                    <p>¡Qué momento inolvidable! El GOAT levantando la Copa del Mundo. ¡Histórico!</p>
+                </div>
+                
+                <div class="moderation-actions">
+                    <button class="action-btn accept-btn">ACEPTAR</button>
+                    <button class="action-btn delete-btn">ELIMINAR</button>
+                </div>
+            </div>
+            
+        </div>
+        
+    </main>
+    
+    <footer class="contact-section">
+        <div class="contact-info">
+          <div class="section-title">CONTÁCTANOS</div>
+            <div class="contact-item">
+                <i class="fab fa-facebook-f"></i>
+                <span>Mega Mundial</span>
+            </div>
+            <div class="contact-item">
+                <i class="fab fa-twitter"></i>
+                <span>@meegamundial</span>
+            </div>
+            <div class="contact-item">
+                <i class="fab fa-instagram"></i>
+                <span>@megamundi4L</span>
+            </div>
+            <div class="contact-item">
+                <i class="fas fa-envelope"></i>
+                <span>mm34@megamun.com</span>
+            </div>
+          </div>
+      </footer>
+    
+    <script src="../JS/admin.js"></script>
+    <script src="../JS/modooscuro.js"></script>
+  </body>
+</html>

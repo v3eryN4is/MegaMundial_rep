@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Mega Mundial | Iniciar sesión</title>
+    <meta name="author" content="Maria" />
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <link rel="stylesheet" href="../CSS/principal.css" />
+    <link rel="stylesheet" href ="../CSS/login.css"/>
+    <link rel="stylesheet" href ="../CSS/modooscuro.css"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <logo class="logo">
+        <button class="text-logo"><a href="MegaMundial.html">MEGA MUNDIAL</a></button>
+      </logo>
+      <navbar class="navbar">
+        <form class="search-bar" action="/search" method="get">
+          <input
+            type="text"
+            placeholder="Escribe tu búsqueda..."
+            name="q"
+            class="search-input"
+          />
+          <button type="submit" class="search-button">Buscar</button>
+        </form>
+      </navbar>
+      <hbuttons>
+        <div class ="theme-switch-wrapper">
+        
+        </div>
+        <button class="general" onclick="window.location.href='login.html'">Iniciar sesión</button>
+        <button class="general" onclick="window.location.href='principal.html'">Registrarse</button>
+        <button id="perfil"></button>
+      </hbuttons>
+    </header>
+    <div class="container">
+      <div class="espacio"></div>
+      <div class="form-section">
+          
+          <div class="subtitle">Inicia sesión en tu cuenta</div>
+          
+          <div class="social-login">
+              <button class="social-btn facebook-btn" id="facebookBtn">
+                  <i class="fab fa-facebook-f"></i> Iniciar sesión con Facebook
+              </button>
+              <button class="social-btn google-btn" id="googleBtn">
+                  <i class="fab fa-google"></i> Iniciar sesión con Google
+              </button>
+              <button class="social-btn apple-btn" id="appleBtn">
+                  <i class="fab fa-apple"></i> Iniciar sesión con Apple
+              </button>
+          </div>
+          
+          <div class="divider">
+              <span>O inicia sesión con tu email</span>
+          </div>
+          
+          <form id="loginForm">
+              <div class="form-group">
+                  <label for="loginEmail">Email</label>
+                  <input type="email" id="loginEmail" placeholder="alguien@micorreo.com">
+                  <div class="error-message" id="emailError"></div>
+              </div>
+              
+              <div class="form-group">
+                  <label for="loginPassword">Contraseña</label>
+                  <input type="password" id="loginPassword" placeholder="Ingresa tu contraseña">
+                  <div class="error-message" id="passwordError"></div>
+              </div>
+
+              <div class="form-options">
+                  <label class="remember-me">
+                      <input type="checkbox" id="rememberMe">
+                      <span>Recordar mi sesión</span>
+                  </label>
+                  <a href="#" class="forgot-password">¿Olvidaste tu contraseña?</a>
+              </div>
+              
+              <button type="submit" class="submit-btn" id="loginBtn">
+                  <span class="btn-text">Iniciar Sesión</span>
+                  <div class="loading-spinner" id="loadingSpinner"></div>
+              </button>
+              
+              <div class="success-message" id="successMessage"></div>
+
+              <div class="register-link">
+                  <p>¿No tienes una cuenta? <a href="../HTML/registro.html">Regístrate aquí</a></p>
+              </div>
+          </form>
+      </div>
+    </div>
+    <footer class="contact-section">
+        
+        <div class="contact-info">
+          <div class="section-title">CONTÁCTANOS</div>
+            <div class="contact-item">
+                <i class="fas fa-building"></i>
+                <span>Mega Mundial</span>
+            </div>
+            <div class="contact-item">
+                <i class="fab fa-twitter"></i>
+                <span>@megamundial</span>
+            </div>
+            <div class="contact-item">
+                <i class="fab fa-instagram"></i>
+                <span>@megamundi4L</span>
+            </div>
+            <div class="contact-item">
+                <i class="fas fa-envelope"></i>
+                <span>mm34@megamun.com</span>
+            </div>
+          </div>
+        </footer>
+       
+
+    <script src="../JS/login.js"></script>
+    <script src="../JS/modooscuro.js"></script>
+  </body>
+</html>

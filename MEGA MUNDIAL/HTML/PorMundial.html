@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="description" content="Categorías de las publicaciones del usuario">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>MegaMundial | Categorías</title>
+		
+		<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+
+		<!--REFERENCIA AL CSS GLOBAL DE HEADER Y FOOTER-->
+		<link rel="stylesheet" href="../CSS/EstiloHyF.css">
+
+		<!--REFERENCIA AL CSS PROPIO DE ESTA PAGINA-->
+		<link rel="stylesheet" href="../CSS/PorMundialEstilo.css">
+
+	</head>
+	<body>
+
+		<!--INFO DEL HEADER-->
+		<header>
+			<h1><a href="MegaMundial.html">MEGA MUNDIAL</a></h1>
+
+			<div class="search-bar">
+				<input type="text" id="search" placeholder="Buscar categoría...">
+			</div>
+
+			<button id="themeToggle">Modo oscuro</button>
+			<button class="menu-btn" id="menuBtn">☰</button>
+
+			<div class="desktop-buttons">
+				<a href="login.html">Iniciar sesión</a>
+				<a href="principal.html">Registrarse</a>
+			</div>
+
+			<div class="menu-options" id="menuOptions">
+				<a href="login.html">Iniciar sesión</a>
+				<a href="principal.html">Registrarse</a>
+			</div>
+		</header>
+
+		<!--INDO DEL BANNER-->
+		<div class="banner" id="banner">
+			<div class="banner-content">
+				<h2 id="tituloMundial">MUNDIAL XXXX</h2>
+				<img id="bandera" src="" alt="Bandera">
+			</div>
+		</div>
+
+		<!--INFO DE CADA SECCION/CATEGORIA-->
+		<div class="section" onclick="irACategoria('equipos')">Equipos ></div>
+		<div class="section" onclick="irACategoria('entrevistas')">Entrevistas ></div>
+		<div class="section" onclick="irACategoria('partidos')">Partidos ></div>
+		<div class="section" onclick="irACategoria('polemicas')">Polémicas ></div>
+		<div class="section" onclick="irACategoria('asistentes')">Asistentes ></div>
+		<div class="section" onclick="irACategoria('incidentes')">Incidentes ></div>
+		<div class="section" onclick="irACategoria('noticias')">Noticias ></div>
+
+		<!--INFO DEL FOOTER-->
+		<footer>
+			<p>Contáctanos:</p>
+			<a href="#">TikTok</a> |
+			<a href="#">Instagram</a> |
+			<a href="#">Facebook</a> |
+			<a href="#">Guía de uso</a>
+		</footer>
+		
+		<!--REFERENCIA AL JS-->
+		<script src="../JS/InfoMundiales.js"></script>
+		<script src="../JS/ScriptGlobal.js"></script>
+		<script src="../JS/ScriptPorMundial.js"></script>
+		
+	</body>
+</html>

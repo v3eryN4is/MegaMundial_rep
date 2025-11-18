@@ -1,0 +1,91 @@
+/*ESTILO DEL BANNER */
+.hero {
+	margin-top: 60px;
+	height: 60vh;
+	background: url('../Imagenes/FondoContador.png') center/cover no-repeat;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	text-align: center;
+	color: white;
+	padding: 0 20px;
+	position: relative;
+}
+
+.hero-content {
+	backdrop-filter: blur(7px);
+	padding: 20px 30px;
+	border-radius: 10px;
+}
+
+.hero h1 {
+	font-family: 'Roboto', sans-serif;
+	font-size: 4rem;
+	margin: 0;
+}
+
+.countdown {
+	font-family: 'Roboto', sans-serif;
+	margin-top: 10px;
+	font-size: 2rem;
+	font-weight: 600;
+}
+
+/*ESTILO DE LA SECCION DE CONTENIDO*/
+.section {
+	max-width: 900px;
+	margin: 50px auto;
+	padding: 0 20px;
+}
+
+.grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+	gap: 20px;
+}
+
+/*ESTILO DE LAS TARJETAS*/
+.card {
+	position: relative;
+	height: 200px;
+	border-radius: 12px;
+	cursor: pointer;
+	overflow: hidden;
+	opacity: 0;
+	transform: translateY(30px);
+	transition: opacity .6s ease, transform .6s ease;
+	display: flex;
+	align-items: flex-end;
+}
+
+.card img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	display: block;
+}
+
+.card h3 {
+	position: absolute;
+	bottom: 10px;
+	left: 50%;
+	transform: translateX(-50%);
+	color: white;
+	font-size: 1.8rem;
+	text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+	font-family: 'Bebas Neue', sans-serif;
+	margin: 0;
+	padding: 0 10px;
+	text-align: center;
+}
+
+.card.visible {
+	opacity: 1;
+	transform: translateY(0);
+}
+
+
+/*ESTILO EN MODO OSCURO*/
+body.dark .card h3 {
+	color: #fff;
+}

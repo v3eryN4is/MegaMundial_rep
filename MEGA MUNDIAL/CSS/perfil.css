@@ -1,0 +1,339 @@
+/*AJUSTES GLOBALES PARA EL PERFIL */
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: #fff;
+
+}
+
+/* Contenedor principal que se expande para llenar el espacio libre */
+.profile-container {
+    flex-grow: 1; 
+    padding-top: 100px;
+    padding-bottom: 50px;
+    max-width: 1100px;
+    margin: 0 auto; 
+    background-color: white; 
+    color: #333; 
+}
+
+
+/*CABECERA Y TÍTULO DEL PERFIL */
+.profile-header {
+    display: flex;
+    align-items: center;
+    padding: 0 40px;
+    margin-bottom: 20px;
+}
+
+.profile-avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background-color: #ccc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3em;
+    color: #555;
+    margin-right: 20px;
+    margin-top: 10px;
+}
+
+.profile-info h1 {
+    font-size: 1.2em;
+    margin: 0;
+    color: #555; 
+    font-weight: normal;
+}
+
+.profile-info h2 {
+    font-size: 2.2em;
+    margin: 0;
+    color: #000;
+}
+
+.divider-line {
+    border: 0;
+    border-top: 1px solid #ddd;
+    margin: 20px 40px;
+}
+
+/*SECCIONES: MIS INTERESES Y MIS PUBLICACIONES*/
+.profile-section {
+    padding: 20px 40px;
+}
+
+.profile-section h3 {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+/* --- GRID DE INTERESES --- */
+.interests-grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    padding-bottom: 20px; 
+}
+
+.interest-group {
+    flex: 1; 
+}
+
+.interest-group h4 {
+    font-size: 1em;
+    color: #555;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.interest-cards {
+    display: flex;
+    gap: 15px;
+}
+
+.interest-card {
+    width: 80px;
+    height: 80px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #f8f8f8;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #666;
+    font-size: 0.9em;
+    text-align: center;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+/* Estilo del signo de suma grande */
+.interest-card::before {
+    content: "+";
+    font-size: 2.5em;
+    font-weight: 300;
+    line-height: 0.7;
+    margin-bottom: 5px;
+}
+
+.interest-card:hover {
+    background-color: #eee;
+}
+
+/*ESTILOS DE PUBLICACIÓN (POST) */
+
+.post-card {
+    max-width: 600px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+    background: #fdfdfd;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.post-header {
+    display: flex;
+    align-items: center;
+    padding: 10px 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.post-user-avatar {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: #ccc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2em;
+    color: #555;
+    margin-right: 10px;
+}
+
+.post-username {
+    font-weight: bold;
+    color: #333;
+    font-family: Arial, sans-serif;
+}
+
+.post-content {
+    padding: 15px;
+}
+
+.post-content .post-image {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.post-content p {
+    font-family: Arial, sans-serif;
+    font-size: 0.95em;
+    color: #333;
+    line-height: 1.4;
+    padding: 15px; 
+    background-color: #ebebeb; 
+    border-radius: 5px;
+    margin: 0;
+}
+
+/* Estilo para la tarjeta cuando el usuario está siguiendo el elemento */
+.interest-card.followed {
+    background-color: #2ecc71; 
+    color: white;
+    border-color: #27ae60;
+}
+
+/* Ocultar el signo '+' cuando ya está seguido */
+.interest-card.followed::before {
+    content: "";
+}
+/*SECCIÓN DE SUGERENCIAS PARA SEGUIR */
+.suggestions-list {
+    display: flex;
+    flex-direction: column; 
+    gap: 15px; 
+}
+
+.suggestion-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 20px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    transition: background-color 0.2s;
+}
+
+.suggestion-card:hover {
+    background-color: #f0f0f0;
+}
+
+.suggestion-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #ddd;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5em;
+    margin-right: 15px;
+    flex-shrink: 0;
+}
+
+.suggestion-info {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.suggestion-name {
+    font-weight: bold;
+    color: #333;
+    font-size: 1em;
+}
+
+.suggestion-category {
+    font-size: 0.8em;
+    color: #777;
+}
+
+.follow-btn {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.2s, transform 0.2s;
+    flex-shrink: 0;
+}
+
+.follow-btn:hover {
+    background-color: #0056b3;
+    transform: translateY(-1px);
+}
+
+/* Estilo para el estado "Siguiendo" */
+.follow-btn.following {
+    background-color: #2ecc71;
+    color: white;
+}
+/*ESTILOS PARA EL DROPDOWN DE INTERESES }*/
+
+.dropdown-container {
+    position: relative;
+    display: inline-block;
+    margin-top: 10px; 
+}
+
+.add-interest-btn {
+    background-color: #f0f0f0;
+    color: #555;
+    border: 1px solid #ccc;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.2s;
+    font-size: 0.9em;
+}
+
+.add-interest-btn:hover {
+    background-color: #e0e0e0;
+}
+
+.dropdown-list {
+    list-style: none;
+    padding: 0;
+    margin: 5px 0 0 0;
+    position: absolute;
+    z-index: 10;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    min-width: 200px;
+    display: none; 
+}
+
+.dropdown-list.active {
+    display: block;
+}
+
+.dropdown-list li {
+    padding: 10px 15px;
+    cursor: pointer;
+    color: #333;
+    font-size: 0.9em;
+    font-family: Arial, sans-serif;
+}
+
+.dropdown-list li:hover {
+    background-color: #007bff;
+    color: white;
+}
+
+/* Estilo para las tarjetas ya agregadas (ahora las creará JS) */
+.followed-item {
+    background-color: #2ecc71; 
+    color: white;
+    padding: 8px 12px;
+    border-radius: 5px;
+    margin-right: 10px;
+    margin-bottom: 10px;
+    display: inline-block;
+    font-size: 0.9em;
+    font-family: Arial, sans-serif;
+}

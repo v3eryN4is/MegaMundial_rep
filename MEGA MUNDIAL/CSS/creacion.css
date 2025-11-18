@@ -1,0 +1,167 @@
+/*CONTENEDOR PRINCIPAL Y TÍTULO*/
+.creation-container {
+    padding-top: 100px;
+    padding-bottom: 50px;
+    max-width: 700px; 
+    margin: 0 auto; 
+    color: #333; 
+    min-height: 100vh;
+}
+
+.main-title {
+    font-size: 3em;
+    font-family: "Bebas Neue", sans-serif;
+    margin-bottom: 30px;
+    color: #000;
+}
+
+/*SECCIONES DE FORMULARIO (CATEGORÍA Y MUNDIAL)*/
+.creation-section {
+    background-color: #e6ffe6;
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 5px;
+    border: 1px solid #c8ecc8;
+}
+
+.creation-section h2 {
+    font-size: 1.5em;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    color: #333;
+    margin-top: 0;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #b3e6b3;
+    padding-bottom: 5px;
+}
+
+.creation-section p, .creation-section label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555;
+    font-family: Arial, sans-serif;
+}
+
+/* Estilo para inputs y textarea */
+.creation-section input[type="text"], 
+.creation-section input[type="number"],
+.creation-section textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    box-sizing: border-box;
+    font-size: 1em;
+}
+
+/* Ajuste específico para Reseña */
+#mundial-review {
+    resize: vertical;
+}
+
+/* --- CATEGORÍA INPUT GRUPO --- */
+.category-input-group {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.category-input-group input {
+    flex-grow: 1; 
+    margin-bottom: 0;
+}
+
+
+/*ÁREA DE CARGA DE ARCHIVOS */
+.file-upload-area {
+    border: 2px dashed #b3e6b3;
+    border-radius: 8px;
+    padding: 30px;
+    text-align: center;
+    cursor: pointer;
+    background-color: #f0fff0;
+    margin-top: 20px;
+    position: relative;
+}
+
+.upload-icon-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 60px;
+    height: 60px;
+    border: 1px solid #b3e6b3;
+    border-radius: 50%;
+    margin: 0 auto 10px auto;
+    position: relative;
+    font-size: 1.5em;
+    color: #6c6c6c;
+}
+
+.upload-icon {
+    position: absolute;
+    animation: bounce 2s infinite;
+}
+
+.file-upload-area p {
+    font-size: 0.9em;
+    color: #666;
+    margin: 0;
+    font-weight: normal;
+}
+
+/* Animación de la flecha de descarga/carga */
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0);
+    }
+    40% {
+        transform: translateY(-5px);
+    }
+    60% {
+        transform: translateY(-2px);
+    }
+}
+
+.upload-label {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+}
+
+/*BOTONES DE ACCIÓN (ACEPTAR, CANCELAR)*/
+.final-actions {
+    display: flex;
+    justify-content: flex-end; 
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.action-btn {
+    padding: 10px 25px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 1em;
+    transition: opacity 0.2s;
+}
+
+.action-btn:hover {
+    opacity: 0.85;
+}
+
+.accept-btn {
+    background-color: #2ecc71;
+    color: white;
+}
+
+.cancel-btn {
+    background-color: #007bff;
+    color: white;
+}

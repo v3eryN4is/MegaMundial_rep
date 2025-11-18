@@ -1,0 +1,309 @@
+/*SWITCH DE MODO OSCURO*/
+
+.theme-switch-wrapper {
+
+    align-items: center;
+    gap: 10px;
+    margin-right: 10px;
+}
+
+.theme-label {
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 0.9em;
+    white-space: nowrap;
+}
+
+.theme-switch {
+    display: inline-block;
+    height: 24px;
+    position: relative;
+    width: 50px;
+}
+
+.theme-switch input {
+    display: none;
+}
+
+.slider {
+    background-color: #ccc;
+    bottom: 0;
+    cursor: pointer;
+    left: 0;
+    position: absolute;
+    right: 0;
+    top: 0;
+    transition: .4s;
+}
+
+.slider:before {
+    background-color: white;
+    bottom: 3px;
+    content: "";
+    height: 18px;
+    left: 3px;
+    position: absolute;
+    transition: .4s;
+    width: 18px;
+}
+
+input:checked + .slider {
+    background-color: #00bfff;
+}
+
+input:checked + .slider:before {
+    transform: translateX(26px);
+}
+
+.slider.round {
+    border-radius: 34px;
+}
+
+.slider.round:before {
+    border-radius: 50%;
+}
+
+/* Efecto hover */
+.theme-switch:hover .slider {
+    box-shadow: 0 0 5px #00bfff;
+}
+
+/*ESTILOS DE MODO OSCURO*/
+
+/* Variables CSS para colores */
+:root {
+    --bg-primary: #ffffff;
+    --bg-secondary: #ffffff;
+    --bg-card: white;
+    --text-primary: white;
+    --text-secondary: #ccc;
+    --text-dark: #333;
+    --accent-color: #00bfff;
+    --border-color: #333;
+}
+
+.dark-mode {
+    --bg-primary: #0a0a0a;
+    --bg-secondary: #000;
+    --bg-card: #1a1a1a;
+    --text-primary: #ffffff;
+    --text-secondary: #b0b0b0;
+    --text-dark: #e0e0e0;
+    --accent-color: #1d57dc;
+    --border-color: #333;
+}
+
+/* Aplicar variables al body */
+body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+}
+
+body.dark-mode {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+}
+
+/* Header en modo oscuro */
+.dark-mode .header {
+    background-color: var(--bg-secondary);
+    border-bottom: 1px solid var(--border-color);
+}
+
+/* Container principal */
+.dark-mode .container {
+    background-color: var(--bg-card);
+    color: var(--text-dark);
+}
+
+.dark-mode .form-section {
+    background-color: var(--bg-card);
+    color: var(--text-dark);
+}
+
+/* Perfil en modo oscuro */
+.dark-mode .profile-container {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+}
+
+.dark-mode .profile-info h1 {
+    color: var(--text-secondary);
+}
+
+.dark-mode .profile-info h2 {
+    color: var(--text-primary);
+}
+
+.dark-mode .profile-section h3 {
+    color: var(--text-primary);
+}
+
+.dark-mode .interest-group h4 {
+    color: var(--text-secondary);
+}
+
+.dark-mode .interest-card {
+    background-color: var(--bg-card);
+    border-color: var(--border-color);
+    color: var(--text-secondary);
+}
+
+.dark-mode .interest-card:hover {
+    background-color: #2a2a2a;
+}
+
+/* Publicaciones en modo oscuro */
+.dark-mode .post-card {
+    background-color: var(--bg-card);
+    border-color: var(--border-color);
+    color: var(--text-dark);
+}
+
+.dark-mode .post-header {
+    border-bottom-color: var(--border-color);
+}
+
+.dark-mode .post-username {
+    color: var(--text-primary);
+}
+
+.dark-mode .post-content p {
+    background-color: #2a2a2a;
+    color: var(--text-primary);
+}
+
+.dark-mode .post-actions {
+    border-top-color: var(--border-color);
+}
+
+/* Formularios en modo oscuro */
+.dark-mode input,
+.dark-mode select,
+.dark-mode textarea {
+    background-color: var(--bg-card);
+    border-color: var(--border-color);
+    color: var(--text-primary);
+}
+
+.dark-mode input::placeholder {
+    color: var(--text-secondary);
+}
+
+.dark-mode input:focus,
+.dark-mode select:focus {
+    border-color: var(--accent-color);
+    box-shadow: 0 0 0 2px rgba(0, 191, 255, 0.2);
+}
+
+/* Botones en modo oscuro */
+.dark-mode .general {
+    background-color: var(--accent-color);
+    color: white;
+}
+
+.dark-mode .general:hover {
+    background-color: #0099cc;
+}
+
+.dark-mode .submit-btn {
+    background: linear-gradient(135deg, var(--accent-color) 0%, #0099cc 100%);
+}
+
+.dark-mode .social-btn {
+    background-color: var(--bg-card);
+    border-color: var(--border-color);
+    color: var(--text-primary);
+}
+
+.dark-mode .social-btn:hover {
+    background-color: #2a2a2a;
+}
+
+/* Footer en modo oscuro */
+.dark-mode .footer {
+    background-color: var(--bg-secondary);
+    border-top: 1px solid var(--border-color);
+}
+
+.dark-mode .contact-section {
+    background-color: var(--bg-secondary);
+}
+
+.dark-mode .footer-links a,
+.dark-mode .contact-info li {
+    color: var(--text-secondary);
+}
+
+.dark-mode .footer-links a:hover {
+    color: var(--accent-color);
+}
+
+/* Hero section en modo oscuro */
+.dark-mode .hero-section {
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+}
+
+/* Dashboard en modo oscuro */
+.dark-mode .dashboard-card {
+    background-color: var(--bg-card);
+    color: var(--text-dark);
+}
+
+.dark-mode .dashboard-card button {
+    background-color: var(--accent-color);
+}
+
+.dark-mode .dashboard-card button:hover {
+    background-color: #0099cc;
+}
+
+/* Modal de intereses en modo oscuro */
+.dark-mode .modal-content {
+    background-color: var(--bg-card);
+    color: var(--text-primary);
+}
+
+.dark-mode .modal-content input {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    border-color: var(--border-color);
+}
+
+.dark-mode .btn-cancelar {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    border-color: var(--border-color);
+}
+
+.dark-mode .btn-agregar {
+    background-color: var(--accent-color);
+    color: white;
+}
+
+/* Divider lines */
+.dark-mode .divider-line {
+    border-top-color: var(--border-color);
+}
+
+/* Search bar en modo oscuro */
+.dark-mode .search-bar {
+    background-color: var(--bg-card);
+}
+
+.dark-mode .search-input {
+    background-color: var(--bg-card);
+    color: var(--text-primary);
+}
+
+.dark-mode .search-input::placeholder {
+    color: var(--text-secondary);
+}
+
+.dark-mode .search-button {
+    color: var(--text-secondary);
+}
+
+.dark-mode .search-button:hover {
+    color: var(--accent-color);
+}

@@ -1,0 +1,97 @@
+/*ESTILO DE LA PORTADA*/
+.portada {
+	margin-top: 65px;
+	width: 100%;
+	height: 45vh;
+	background-size: cover;
+	background-position: center;
+	position: relative;
+	display: flex;
+	align-items: flex-end;
+	padding: 20px;
+}
+
+.portada .overlay {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	background: rgba(0,0,0,0.45);
+}
+
+.portada h2 {
+	position: relative;
+	font-size: 2rem;
+	color: white;
+	font-weight: bold;
+	margin: 0;
+	z-index: 2;
+}
+
+/*ESTILO DEL CONTENIDO EN GENERAL*/
+.contenido {
+	padding: 20px;
+}
+
+.contenido img {
+	width: 130px;
+	display: block;
+	margin-bottom: 15px;
+}
+
+.contenido h3 {
+	margin-top: 20px;
+}
+
+body.dark .portada .overlay {
+	background: rgba(255,255,255,0.25);
+}
+
+
+/*ESTILO DEL BANNER*/
+.banner {
+	margin-top: 60px;
+	height: 240px;
+	background-size: cover;
+	background-position: center;
+	position: relative;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	text-align: center;
+	color: white;
+}
+
+.banner::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	background: rgba(0,0,0,0.4);
+}
+
+.banner-content {
+	position: relative;
+	z-index: 1;
+}
+
+.banner-content img {
+	width: 45px;
+	margin-left: 10px;
+	vertical-align: middle;
+}
+
+/*ESTILO DE LAS SECCIONES*/
+.section {
+	background: var(--azul);
+	color: white;
+	padding: 12px 15px;
+	border-radius: 10px;
+	margin: 12px;
+	cursor: pointer;
+	transition: 0.3s;
+}
+
+.section:hover {
+	background: var(--verde);
+}

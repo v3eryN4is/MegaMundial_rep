@@ -1,0 +1,105 @@
+/*CONTENEDOR PRINCIPAL DEL ADMINISTRADOR*/
+.admin-container {
+    padding-top: 100px;
+    padding-bottom: 50px;
+    max-width: 1000px;
+    margin: 0 auto; 
+    color: #333; 
+    min-height: calc(100vh - 70px - 150px);
+    padding-left: 40px;
+    padding-right: 40px;
+}
+
+
+/*CABECERA Y BOTÓN DE ACCIÓN*/
+.admin-header {
+    display: flex;
+    align-items: center;
+    padding: 0 40px;
+    margin-bottom: 30px;
+}
+
+.admin-header h1 {
+    font-size: 2.2em;
+    margin: 0;
+    margin-left: 20px;
+    color: #333;
+    font-family: "Bebas Neue", sans-serif;
+}
+
+
+.profile-avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background-color: #ccc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3em;
+    color: #555;
+    margin-right: 20px;
+}
+
+
+.create-category-btn {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    font-size: 1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 6px rgba(0, 123, 255, 0.2);
+    font-family: Arial, sans-serif;
+}
+
+.create-category-btn:hover {
+    background-color: #0056b3;
+}
+
+
+
+/* ESTILOS DE PUBLICACIONES Y MODERACIÓN*/
+
+.moderation-card {
+    margin-bottom: 40px;
+    max-width: 600px; 
+}
+
+/* Contenedor de los botones ACEPTAR/ELIMINAR */
+.moderation-actions {
+    display: flex;
+    justify-content: flex-end; 
+    gap: 10px;
+    padding: 15px;
+    border-top: 1px solid #eee;
+}
+
+.action-btn {
+    padding: 8px 20px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: opacity 0.2s;
+    font-family: Arial, sans-serif;
+    font-size: 0.9em;
+}
+
+.action-btn:hover {
+    opacity: 0.8;
+}
+
+.accept-btn {
+    background-color: #007bff;
+    color: white;
+}
+
+.delete-btn {
+    background-color: #e74c3c;
+    color: white;
+}

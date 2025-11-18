@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MegaMundial | Publicar</title>
+
+  <!-- REFERENCIA CSS global -->
+  <link rel="stylesheet" href="../CSS/EstiloHyF.css">
+  
+  <!-- REFERENCIA CSS PROPIO DE ESTA PAGINA -->
+  <link rel="stylesheet" href="../CSS/PublicarEstilo.css">
+  
+</head>
+
+<body class="publicar">
+
+  <!-- TARJETA DE PUBLICACIÓN -->
+  <div class="card">
+    <h2>Crear Publicación</h2>
+    <form id="publicarForm">
+
+      <label for="categoria">Categoría:</label>
+      <select id="categoria">
+        <!-- Se llenará dinámicamente desde ScriptPublicar.js -->
+      </select>
+
+      <label for="mundial">Mundial:</label>
+      <select id="mundial">
+        <!-- Se llenará dinámicamente desde ScriptPublicar.js -->
+      </select>
+      
+      <textarea id="descripcion" placeholder="Escribe tu publicación..."></textarea>
+      
+      <label for="media">Imagen o Video:</label>
+      <div class="upload-area" id="uploadArea">
+        <div class="upload-icon-container">
+          <i class="fas fa-arrow-down upload-icon"></i>
+          <i class="fas fa-file-image file-icon"></i>
+        </div>
+        <p>Arrastra o cargue desde su dispositivo <br> un archivo PNG, JPG o MP4</p>
+        <input type="file" id="media" accept="image/png, image/jpeg, video/mp4" style="display:none;">
+      </div>
+
+      <button type="submit" id="btnEnviar">Enviar para aprobación</button>
+
+    </form>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>Contáctanos:</p>
+    <a href="#">TikTok</a> |
+    <a href="#">Instagram</a> |
+    <a href="#">Facebook</a> |
+    <a href="#">Guía de uso</a>
+  </footer>
+
+  <!-- REFERENCIA JS -->
+  <!-- Primero InfoMundiales.js para inicializar LocalStorage -->
+  <script src="../JS/InfoMundiales.js"></script>
+  <!-- Después ScriptPublicar.js con toda la funcionalidad -->
+  <script src="../JS/ScriptPublicar.js"></script>
+  <!-- Script global si tienes funciones compartidas -->
+  <script src="../JS/ScriptGlobal.js"></script>
+
+</body>
+</html>
